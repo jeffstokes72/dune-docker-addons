@@ -1,0 +1,4 @@
+{
+  "name": "Dune Docker Addons",
+  "install": "python3 --version && python3 -m py_compile scripts/validate_catalog.py"
+}
